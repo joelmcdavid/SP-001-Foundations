@@ -231,6 +231,10 @@ A professional finishes when the Pull Request is approved.
 
 A Solutionist finishes when the change safely reaches production and delivers value.
 
+
+---
+
+
 # 🌳 Practical Labs: Branching, Releases & Repository Management 
 
 ## 🎯 Why Branches Exist
