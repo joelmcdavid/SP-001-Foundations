@@ -183,3 +183,119 @@ Repeat throughout day.
 Most merge conflicts are not technical problems.
 
 They are communication problems arriving in technical form.
+
+# 🤝 Practical Labs: Synchronisation & Collaboration 
+
+## 🎯 Why These Labs Matter
+
+Most Git tutorials teach:
+
+- git add
+- git commit
+- git push
+
+Real engineers spend just as much time keeping repositories synchronised.
+
+Understanding how developers stay in sync is one of the most important Git skills.
+
+---
+
+## 🔄 Fetch vs Pull
+
+### Git Fetch
+
+Downloads information from GitHub without changing local files.
+
+Visual:
+
+🌍 GitHub
+    ↓
+📦 Download Information
+    ↓
+💻 Local Repository
+
+Purpose:
+
+- Review incoming changes safely
+- Check what has changed before updating
+
+---
+
+### Git Pull
+
+Downloads changes and applies them locally.
+
+Visual:
+
+🌍 GitHub
+    ↓
+📥 Download
+    ↓
+🔀 Merge
+    ↓
+💻 Updated Repository
+
+Purpose:
+
+- Bring local repositories up to date
+- Synchronise with team members
+
+---
+
+## 🚀 Collaboration Workflow
+
+Modern Git collaboration follows this pattern:
+
+Developer
+    ↓
+Fetch
+    ↓
+Review Changes
+    ↓
+Pull
+    ↓
+Develop
+    ↓
+Commit
+    ↓
+Push
+
+---
+
+## 🏢 Real Company Scenario
+
+Imagine:
+
+👨 Joel
+👩 Sarah
+
+Both work from separate machines.
+
+GitHub acts as the central source of truth.
+
+Visual:
+
+👨 Developer A
+      │
+      ▼
+
+🌍 GitHub Repository
+
+      ▲
+      │
+
+👩 Developer B
+
+Both developers must regularly synchronise with GitHub to avoid conflict.
+
+---
+
+## 🧠 Solutionist Insight
+
+Git is not a file storage system.
+
+Git is a collaboration system.
+
+The goal is not merely saving files.
+
+The goal is synchronising people.
