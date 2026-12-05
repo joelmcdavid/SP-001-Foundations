@@ -230,3 +230,136 @@ A developer finishes when they push.
 A professional finishes when the Pull Request is approved.
 
 A Solutionist finishes when the change safely reaches production and delivers value.
+
+# 🌳 Practical Labs: Branching, Releases & Repository Management 
+
+## 🎯 Why Branches Exist
+
+Branches allow multiple streams of work to exist simultaneously.
+
+Visual:
+
+main
+ │
+ ├── feature-login
+ │
+ ├── feature-dashboard
+ │
+ └── release
+
+Each branch has its own history and purpose.
+
+---
+
+## 🔀 Merging
+
+A merge combines work from one branch into another.
+
+Visual:
+
+feature-branch
+       │
+       ▼
+
+      Merge
+
+       │
+       ▼
+
+      main
+
+Purpose:
+
+- Combine completed work
+- Preserve development history
+
+---
+
+## 🏭 Release Workflows
+
+Real organisations often use:
+
+- main
+- development
+- release
+- production
+
+Visual:
+
+development
+      ↓
+
+release
+      ↓
+
+production
+
+Changes move through stages before reaching end users.
+
+---
+
+## 🧹 Branch Lifecycle
+
+A professional engineer manages the entire lifecycle of a branch.
+
+Visual:
+
+🌱 Create
+      ↓
+💻 Develop
+      ↓
+✅ Commit
+      ↓
+🚀 Push
+      ↓
+🔀 Merge
+      ↓
+🗑 Delete Local Branch
+      ↓
+🌍 Delete Remote Branch
+      ↓
+🧹 Prune References
+
+---
+
+## 🌍 Local vs Remote Branches
+
+Local branch:
+
+Exists on your machine.
+
+Remote branch:
+
+Exists on GitHub.
+
+Deleting a local branch does not delete the GitHub branch.
+
+---
+
+## 🛡 Branch Protection
+
+Critical branches often have safeguards.
+
+Examples:
+
+- main
+- production
+- release
+
+Protection can prevent:
+
+- Deletion
+- Force pushes
+- Direct modification
+
+Purpose:
+
+Protect critical business systems from accidental damage.
+
+---
+
+## 🧠 Solutionist Insight
+
+Professional engineers do not simply create branches.
+
+They understand the complete lifecycle of a branch from creation to retirement while protecting repository integrity.
