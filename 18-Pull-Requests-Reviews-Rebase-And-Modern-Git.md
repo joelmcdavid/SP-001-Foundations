@@ -881,4 +881,279 @@ A Solutionist thinks:
 
 Git is not simply version control.
 
+
+---
+
+
+# ⚔️ Practical Labs: Pull Requests, Merge Conflicts & Modern Collaboration 
+
+## 🎯 Why Merge Conflicts Exist
+
+Git was designed to protect developers from accidentally overwriting each other's work.
+
+A merge conflict is not a Git failure.
+
+It is Git asking a question.
+
+---
+
+# 🧠 The Joel Merge Conflict Rule™
+
+When Git reports a conflict, Git is effectively asking:
+
+> "Before you overwrite this, are you aware someone else already changed it?"
+
+This simple explanation captures the purpose of:
+
+- Push rejections
+- Pull requests
+- Merges
+- Rebase operations
+- Merge conflicts
+- Team collaboration
+
+---
+
+## 🤝 Multi-Developer Workflow
+
+Visual:
+
+👨 Developer A
+      ↓
+✅ Commit
+      ↓
+🚀 Push
+
+👩 Developer B
+      ↓
+✅ Commit
+      ↓
+🚫 Push Rejected
+
+      ↓
+
+🔄 Pull Latest Changes
+
+      ↓
+
+✅ Synchronise
+
+---
+
+## 🚫 Push Rejections
+
+Git may reject a push when newer work already exists remotely.
+
+Visual:
+
+GitHub
+     │
+     ▼
+
+New Commit Exists
+
+     │
+     ▼
+
+🚫 Push Rejected
+
+Purpose:
+
+Prevent accidental overwrite of another developer's work.
+
+---
+
+## ⚔️ File-Level Conflict
+
+Lab 24 introduced a file-level conflict.
+
+Example:
+
+Developer A adds:
+
+- IT Support Desk Available 24/7
+
+Developer B adds:
+
+- Security Team Contact List Added
+
+Result:
+
+✅ Both changes can coexist.
+
+---
+
+## 🔥 Line-Level Conflict
+
+Lab 25 introduced a true merge conflict.
+
+Developer A:
+
+Created by Infrastructure Team.
+
+Developer B:
+
+Created by Security Team.
+
+Result:
+
+❌ Both statements cannot be true simultaneously.
+
+Human judgement is required.
+
+---
+
+## 🔍 Understanding Conflict Markers
+
+Git highlights disagreements using:
+
+<<<<<<< HEAD
+
+Current version
+
+=======
+
+Incoming version
+
+>>>>>>>
+
+Meaning:
+
+Git has found two competing versions and requires a decision.
+
+---
+
+## 🎨 Merge Conflict Workflow
+
+Commit A
+
+      │
+
+ ┌────┴────┐
+
+ ▼         ▼
+
+Commit B   Commit C
+
+     \     /
+
+      \   /
+
+       ❌ Conflict
+
+            ↓
+
+     🧠 Human Decision
+
+            ↓
+
+       ✅ Merge Commit
+
+---
+
+## 🔀 Merge vs Rebase
+
+### Merge
+
+Preserves branch history.
+
+Visual:
+
+A
+├─ B
+└─ C
+
+     ↓
+
+     M
+
+---
+
+### Rebase
+
+Rewrites history so work appears to occur sequentially.
+
+Visual:
+
+A
+│
+C
+│
+B'
+
+---
+
+## 🚦 Git Collaboration Maturity Model
+
+🟢 Beginner
+
+git add
+git commit
+git push
+
+Uses Git as file storage.
+
+---
+
+🟡 Intermediate
+
+git fetch
+git pull
+git merge
+
+Understands synchronisation.
+
+---
+
+🟠 Advanced
+
+Branches
+PR Reviews
+Branch Protection
+Conflict Resolution
+Rebase
+
+Understands team workflows.
+
+---
+
+🔵 Solutionist
+
+Understands:
+
+- WHY Git rejects actions
+- WHY conflicts occur
+- HOW to recover safely
+- WHEN business decisions are required
+
+Uses Git as a collaboration platform rather than a backup tool.
+
+---
+
+## 🧠 Final Solutionist Takeaway
+
+Git can tell you:
+
+✅ Who changed the file
+
+✅ What changed
+
+✅ Where it changed
+
+✅ Which versions conflict
+
+Git cannot tell you:
+
+❌ Which version is correct
+
+❌ Which business decision should win
+
+❌ Which team owns the system
+
+That requires human judgement.
+
+A merge conflict is often not a technical problem.
+
+It is a communication problem.
+
 Git is a collaboration system that allows hundreds of engineers to safely build, review, improve, and deploy software without breaking the Golden Branch.
